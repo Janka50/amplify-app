@@ -2,6 +2,6 @@
   "name": "amplify-first-site",
   "version": "1.0.0",
   "scripts": {
-    "build": "echo static site"
+    "build": "mkdir -p dist && cp index.html dist/"
   }
 }
